@@ -1,8 +1,8 @@
-[package]
-name = "kaemomi"
+[workspace]
+resolver = "3"
+members = ["crates/kaemomi-core", "crates/kaemomi-app"]
+default-members = ["crates/kaemomi-app"]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
-
-[dependencies]
-gpui = "0.3.0"
-gpui_platform = "0.3.0"
